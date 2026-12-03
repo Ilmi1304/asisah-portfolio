@@ -18,3 +18,10 @@ Bisa juga membuka `index.html` langsung di browser.
 
 ## Deploy
 Import repository GitHub ini ke Vercel. Pilih Framework Preset `Other`, biarkan Build Command kosong, lalu deploy.
+
+
+## Personalisasi sebelum dipublikasikan
+1. Ganti `emailkamu@gmail.com` pada `index.html` dengan email kamu.
+2. Ganti `usernamekamu` pada tautan Instagram dan TikTok dengan username akun kamu.
+3. Letakkan foto profil di `assets/images/Asisah.jpeg` (buat folder jika belum ada).
+4. Tema gelap menampilkan rasi bintang Aries; tema terang menampilkan animasi daun gugur.

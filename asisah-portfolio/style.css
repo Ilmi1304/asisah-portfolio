@@ -13,3 +13,23 @@ a{color:inherit;text-decoration:none}button{font:inherit}.site-header{height:82p
 @media(max-width:850px){.main-nav{gap:16px}.hero{min-height:600px}.hero-visual{transform:scale(.9)}.skills-grid{grid-template-columns:repeat(2,1fr)}.projects-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}}
 @media(max-width:620px){.site-header{height:70px;padding:0 6%}.main-nav{display:none;position:absolute;top:69px;left:0;right:0;padding:20px 7%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.main-nav.open{display:flex}.menu-toggle{display:block}.theme-toggle{margin-left:auto;margin-right:13px;padding:8px 10px}.theme-label{display:none}.section-shell{width:88%}.hero{grid-template-columns:1fr;padding-top:65px;padding-bottom:85px;gap:15px}.hero-copy{order:1}.hero-visual{order:0;height:340px;transform:none}.photo-frame{height:295px;width:235px}.orbit-one{width:300px;height:300px}.orbit-two{width:330px;height:250px}.card-top{right:0;top:30px}.card-bottom{left:0;bottom:25px}.decor-star{top:30px;left:5px}.decor-sparkle{right:5px;bottom:30px}.hello{margin-top:10px}.hero h1{font-size:58px}.hero-note{margin-top:30px}.scroll-cue{bottom:20px}.content-section{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:25px}.about-quote{min-height:220px}.about-quote p{font-size:26px}.about-facts{gap:22px}.skills-grid{gap:10px}.skill-card{padding:20px 15px;min-height:220px}.projects-grid{grid-template-columns:1fr;gap:16px}.project-art{height:205px}.project-info p{min-height:0}.contact-section{padding:30px 0 70px}.contact-card{padding:60px 18px}.contact-flower{left:6%;top:8%}.contact-sparkle{right:7%;bottom:8%}.site-footer{padding:22px 6%;flex-wrap:wrap;gap:12px}.site-footer p{order:3;width:100%;text-align:center;margin:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Contact links */
+.contact-actions{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;position:relative;z-index:2}
+.social-link{display:inline-flex;align-items:center;gap:8px;padding:13px 17px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--text);font-size:12px;transition:transform .3s,border-color .3s,background .8s}
+.social-link:hover{transform:translateY(-4px);border-color:var(--accent);color:var(--accent)}
+.social-link:first-letter{font-size:18px}
+@media(max-width:620px){.contact-actions{gap:9px}.social-link{padding:12px 13px}}
+
+
+/* Rasi bintang Aries: hanya terlihat saat tema gelap aktif. */
+.aries-constellation{position:fixed;top:105px;right:4.5%;width:clamp(145px,19vw,235px);z-index:0;pointer-events:none;opacity:0;transform:translateY(-8px) scale(.96);transition:opacity 1s ease,transform 1s ease;filter:drop-shadow(0 0 9px #c8a8ff55)}
+.dark .aries-constellation{opacity:.9;transform:translateY(0) scale(1)}
+.aries-constellation svg{display:block;width:100%;height:auto;overflow:visible}
+.aries-lines{fill:none;stroke:#d9c4ff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.78}
+.aries-star{fill:#fff4ce;stroke:#e5d3ff;stroke-width:1.1;filter:drop-shadow(0 0 5px #f4dfff)}
+.aries-star.main-star{r:5.2}
+.aries-label{fill:#e7d9ff;font:10px 'DM Sans',sans-serif;letter-spacing:3px}
+.dark .sky-glow{background:radial-gradient(circle,#a18bc52b,transparent 70%)}
+@media(max-width:620px){.aries-constellation{top:82px;right:3%;width:125px;opacity:0}.dark .aries-constellation{opacity:.72}.aries-label{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.aries-constellation{transition:none}}
